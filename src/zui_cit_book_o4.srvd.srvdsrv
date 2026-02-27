@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_CIT_BOOK'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_CIT_BOOK'
+  }
+}
+define service ZUI_CIT_BOOK_O4 provider contracts odata_v4_ui {
+  expose ZC_CIT_BOOK;
+}

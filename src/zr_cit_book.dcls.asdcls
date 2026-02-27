@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_CIT_BOOK'
+@MappingRole: true
+define role ZR_CIT_BOOK {
+  grant select on ZR_CIT_BOOK
+  where TRUE;
+}
